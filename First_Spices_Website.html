@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHANDI RAM MASALA</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffaf0;
+      color: #333;
+    }
+    header {
+      background: #d2691e;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin: 1rem 0 0.5rem;
+      color: #d2691e;
+    }
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      background: #d2691e;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #a0522d;
+    }
+
+    /* Order form styles */
+    .order-section {
+      background: #fdf3e7;
+      padding: 2rem;
+      margin: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .order-section h2 {
+      text-align: center;
+      color: #d2691e;
+      margin-bottom: 1rem;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input, select, textarea, button {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    button {
+      background: #d2691e;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #a0522d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #f4e1d2;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>CHANDI RAM MASALA</header>
+
+  <div class="container">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Turmeric_powder.jpg" alt="Turmeric">
+      <h3>Turmeric</h3>
+      <p>Bright yellow spice used for flavor, color, and health benefits.</p>
+      <a href="#order" class="btn">Buy Now</a>
+    </div>
+    
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Coriander_powder.jpg" alt="Coriander">
+      <h3>Coriander</h3>
+      <p>Warm, nutty spice that enhances curries and dals.</p>
+      <a href="#order" class="btn">Buy Now</a>
+    </div>
+    
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Red_chilli_powder.jpg" alt="Red Chilli Powder">
+      <h3>Red Chilli Powder</h3>
+      <p>Adds heat and vibrant red color to your dishes.</p>
+      <a href="#order" class="btn">Buy Now</a>
+    </div>
+    
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Cumin_powder.jpg" alt="Cumin Powder">
+      <h3>Cumin Powder</h3>
+      <p>Earthy and aromatic spice, essential for Indian cooking.</p>
+      <a href="#order" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <!-- Order Form Section -->
+  <div class="order-section" id="order">
+    <h2>Place Your Order</h2>
+    <form>
+      <input type="text" name="name" placeholder="Your Full Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="phone" placeholder="Phone Number" required>
+      
+      <select name="spice" required>
+        <option value="">Select Spice</option>
+        <option value="turmeric">Turmeric</option>
+        <option value="coriander">Coriander</option>
+        <option value="redchilli">Red Chilli Powder</option>
+        <option value="cumin">Cumin Powder</option>
+      </select>
+      
+      <input type="number" name="quantity" placeholder="Quantity (in Kg)" required>
+      <textarea name="address" placeholder="Delivery Address" rows="4" required></textarea>
+      
+      <button type="submit">Submit Order</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 CHANDI RAM MASALA. All rights reserved.
+  </footer>
+</body>
+</html>
